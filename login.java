@@ -3,5 +3,6 @@ public class login {
         System.out.println("Welcome to the registration page");
         // Add registration logic here
       System.out.println(" registration successful");
+      System.out.println(" registration successful");
     }
 }
